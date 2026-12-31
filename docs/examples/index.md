@@ -75,3 +75,14 @@ Work through these examples in order to progressively learn PydanticAI — each 
     :material-signal-cellular-3: Advanced
 
 </div>
+
+## Optional exercise with a filtered MCP tool
+
+Use `TestModel` to call a real local tool without a model API key. From the repository root, run the example with Python 3.13+, uv and Node.js 24 with npm.
+
+```bash
+cd filtered_mcp
+npm exec --yes --ignore-scripts --package=sato-agent@0.8.0 -- uv run --no-project filtered_mcp.py
+```
+
+The example uses `MCPToolset.filtered()` to expose one lookup and checks the model's visible tools. Try changing the final text in `TestModel`. The network shortlist stays the same because Pydantic validates the tool's actual return value from the message history.

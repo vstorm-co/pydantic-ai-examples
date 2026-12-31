@@ -33,6 +33,7 @@ echo "OPENAI_API_KEY=your-key-here" > .env
 6. **[Bielik](bielik_example/)** - Local models and tools
 7. **[History Processor](history_processor/)** - Multi-turn conversations
 8. **[OCR Parsing](ocr_parsing_demo/)** - Complex real-world document processing
+9. **[Testing a Filtered MCP Tool](filtered_mcp/)** - Validate a real tool result with a test model
 
 ## Examples Overview
 
@@ -137,6 +138,12 @@ Learn how to work with documents using PydanticAI for OCR (Optical Character Rec
 - Production-ready document processing patterns
 
 [View Example →](ocr_parsing/)
+
+### 9. Testing a Filtered MCP Tool
+
+Use `TestModel` to call one local MCP tool, check which tools the model sees and validate the returned data with Pydantic.
+
+[View Example →](filtered_mcp/)
 
 ## Quick Start
 
